@@ -3,199 +3,202 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ziad Ahmed | Data Analyst</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <meta name="theme-color" content="#080d18" />
+  <meta name="description" content="Ziad Ahmed — Data Analyst building clear dashboards, data products and business insights with Power BI, Python, SQL and Excel." />
+  <title>Ziad Ahmed | Data Analyst & BI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    body {
-      margin: 0;
-      font-family: 'Inter', sans-serif;
-      background-color: #0e0e0e;
-      color: #f0f0f0;
-      scroll-behavior: smooth;
-    }
-    header {
-      background: linear-gradient(135deg, #004182, #0a66c2);
-      text-align: center;
-      padding: 4rem 2rem;
-      background-attachment: fixed;
-    }
-    header img {
-      width: 140px;
-      height: 140px;
-      border-radius: 50%;
-      border: 3px solid white;
-      margin-bottom: 1rem;
-      box-shadow: 0 0 15px rgba(255,255,255,0.3);
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.7rem;
-      animation: fadeInDown 1s ease;
-    }
-    header p {
-      font-size: 1.2rem;
-      margin-top: 0.5rem;
-      opacity: 0.85;
-    }
-    section {
-      max-width: 1000px;
-      margin: auto;
-      padding: 2rem 1rem;
-    }
-    h2 {
-      color: #4db8ff;
-      border-bottom: 2px solid #333;
-      padding-bottom: 0.5rem;
-      margin-bottom: 1.2rem;
-    }
-    .project, .service, .experience, .certificate {
-      background: #1b1b1b;
-      padding: 1.2rem;
-      border-radius: 10px;
-      margin-bottom: 1.5rem;
-      box-shadow: 0 0 8px rgba(0,0,0,0.4);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-    .project:hover, .service:hover, .experience:hover, .certificate:hover {
-      transform: scale(1.02);
-      box-shadow: 0 0 12px rgba(0,150,255,0.5);
-    }
-    h3 {
-      margin: 0;
-      font-size: 1.3rem;
-      color: #4db8ff;
-    }
-    p, a {
-      margin: 0.5rem 0;
-    }
-    a {
-      color: #6ec6ff;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    ul.skills, ul.contact {
-      list-style: none;
-      padding: 0;
-    }
-    ul.skills li, ul.contact li {
-      background: #1e1e1e;
-      padding: 0.6rem 1rem;
-      border-radius: 6px;
-      margin: 0.3rem 0;
-      transition: background 0.3s ease;
-    }
-    ul.skills li:hover, ul.contact li:hover {
-      background: #292929;
-    }
-    footer {
-      text-align: center;
-      padding: 2rem 1rem;
-      background-color: #111;
-      font-size: 0.9rem;
-      color: #aaa;
-    }
-    @keyframes fadeInDown {
-      from { opacity: 0; transform: translateY(-30px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+    :root{--bg:#080d18;--panel:#101827;--panel2:#131f31;--text:#edf4ff;--muted:#9aabc2;--blue:#65a8ff;--cyan:#61e2d0;--line:rgba(165,190,225,.14);--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(35,103,180,.17),transparent 36%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(8,13,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:700 1.2rem 'Space Grotesk';letter-spacing:-.04em}.brand span{color:var(--blue)}
+    .nav-links{display:flex;gap:27px;color:var(--muted);font-size:.9rem}.nav-links a:hover{color:var(--text)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:10px}
+    .hero{padding:100px 0 88px;display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center;min-height:570px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    .eyebrow:before{content:'';width:25px;height:1px;background:var(--cyan)}
+    h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15;letter-spacing:-.04em}
+    h1{font-size:clamp(3rem,6.5vw,5.4rem);margin:22px 0 18px;max-width:760px}
+    h1 span{background:linear-gradient(100deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy{font-size:1.12rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s;border:1px solid var(--line)}
+    .btn-primary{background:linear-gradient(110deg,#397edb,#4eaddc);color:white;border:0;box-shadow:0 10px 28px rgba(53,129,217,.2)}
+    .btn:hover{transform:translateY(-3px)}.btn-ghost{background:rgba(255,255,255,.025)}
+    .hero-card{position:relative;padding:28px;border:1px solid rgba(120,174,239,.22);border-radius:24px;background:linear-gradient(145deg,rgba(22,39,62,.96),rgba(13,23,38,.92));box-shadow:0 25px 80px rgba(0,0,0,.25)}
+    .hero-card:before{content:'';position:absolute;inset:-1px;border-radius:24px;background:linear-gradient(135deg,rgba(101,168,255,.32),transparent 45%,rgba(97,226,208,.15));z-index:-1;filter:blur(16px)}
+    .avatar{width:104px;height:104px;border-radius:22px;object-fit:cover;border:1px solid rgba(255,255,255,.2);background:#1b3554}
+    .hero-card h3{font-size:1.35rem;margin:18px 0 4px}.hero-card p{color:var(--muted);margin:0}
+    .availability{display:flex;align-items:center;gap:8px;color:var(--cyan);font-size:.83rem;margin-top:22px}
+    .dot{width:8px;height:8px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}
+    .mini-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}
+    .mini-stat{padding:12px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025)}
+    .mini-stat strong{display:block;font:600 1.1rem 'Space Grotesk'}.mini-stat small{color:var(--muted)}
+    section{padding:72px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+    .section-kicker{color:var(--cyan);font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+    h2{font-size:clamp(2rem,4vw,3rem);margin:9px 0 0}.section-desc{max-width:470px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+    .panel{background:linear-gradient(145deg,rgba(18,29,46,.92),rgba(13,22,36,.92));border:1px solid var(--line);border-radius:18px;padding:27px}
+    .panel p{color:var(--muted);margin:0}.focus-list{display:grid;gap:13px}
+    .focus-item{display:flex;gap:13px;align-items:flex-start}.focus-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:rgba(101,168,255,.12);color:var(--blue);flex:0 0 auto}
+    .focus-item strong{display:block}.focus-item small{color:var(--muted)}
+    .services,.projects,.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service,.project,.cert{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:23px;transition:.25s;min-width:0}
+    .service:hover,.project:hover,.cert:hover{transform:translateY(-5px);border-color:rgba(101,168,255,.45);background:var(--panel2)}
+    .iconbox{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:rgba(101,168,255,.12);font-size:1.25rem;margin-bottom:18px}
+    .service h3,.project h3,.cert h3{font-size:1.13rem;margin:0 0 10px}.service p,.project p,.cert p{color:var(--muted);font-size:.92rem;margin:0}
+    .project-visual{height:150px;border-radius:12px;margin-bottom:19px;overflow:hidden;position:relative;background:linear-gradient(135deg,#15365b,#17263d)}
+    .project-visual:after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent,rgba(255,255,255,.06),transparent);transform:translateX(-100%);animation:shine 5s infinite}
+    @keyframes shine{60%,100%{transform:translateX(100%)}}
+    .dash-ui{position:absolute;inset:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+    .dash-box{border:1px solid rgba(255,255,255,.18);background:rgba(5,13,25,.45);border-radius:7px;padding:8px}
+    .dash-box b{display:block;font:600 1rem 'Space Grotesk';color:#fff}.dash-box i{display:block;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--blue),var(--cyan));margin-top:10px}
+    .bars{display:flex;align-items:end;gap:6px;height:65px;padding:5px 2px}.bars span{flex:1;border-radius:4px 4px 0 0;background:linear-gradient(var(--cyan),#3984c9)}
+    .project-type{font-size:.72rem;color:var(--cyan);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+    .project-links{display:flex;gap:16px;margin-top:18px;flex-wrap:wrap}.project-links a{font-size:.86rem;color:var(--blue);font-weight:700}.project-links a:hover{color:var(--cyan)}
+    .skills-wrap{display:flex;flex-wrap:wrap;gap:10px}.skill{border:1px solid var(--line);background:rgba(255,255,255,.035);padding:10px 15px;border-radius:9px;color:#d7e5f8;font-size:.9rem}
+    .timeline{display:grid;gap:14px}.role{display:grid;grid-template-columns:160px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}.role:last-child{border:0}
+    .role-date{font-size:.82rem;color:var(--cyan);font-weight:700}.role h3{font-size:1.12rem;margin:0 0 6px}.role p{color:var(--muted);margin:0;font-size:.93rem}
+    .certs{grid-template-columns:repeat(2,1fr)}.cert{display:flex;align-items:center;gap:15px}.cert .iconbox{margin:0;flex:0 0 auto}
+    .contact-panel{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:35px;background:linear-gradient(110deg,rgba(35,91,150,.25),rgba(17,31,49,.95));border:1px solid rgba(101,168,255,.25);border-radius:20px}
+    .contact-panel h2{font-size:2rem}.contact-panel p{color:var(--muted);margin:10px 0 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding-top:75px}.hero-card{max-width:470px}.services,.projects{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.section-head{display:block}.section-desc{margin-top:12px}}
+    @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav-inner{height:66px}.menu{display:block}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;padding:18px 22px 22px;background:#0c1422;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.nav-links.open{display:flex}.hero{padding:65px 0 50px;min-height:auto}h1{font-size:3.15rem}.hero-copy{font-size:1rem}section{padding:54px 0}.services,.projects,.certs{grid-template-columns:1fr}.role{grid-template-columns:1fr;gap:5px}.contact-panel{display:block;padding:25px}.contact-links{margin-top:22px}.project-visual{height:140px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:7px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation:none!important;transition:none!important}}
   </style>
 </head>
 <body>
-  <header data-aos="fade-down">
-    <img src="profile.jpg" alt="Ziad Ahmed" />
-    <h1>Ziad Ahmed Mohamed</h1>
-    <p>Data Analyst | Power BI | Python | SQL | Excel</p>
-  </header>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">Z<span>.</span>AHMED</a>
+      <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
 
   <main>
-    <section data-aos="fade-up">
-      <h2>About Me</h2>
-      <p>Highly motivated Data Analyst with certifications from Google and NTI. Skilled at solving business problems through data and building interactive dashboards using Power BI, Python, SQL, and Excel.</p>
-    </section>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Data Analyst · BI Developer</div>
+        <h1>Turning data into <span>decisions.</span></h1>
+        <p class="hero-copy">I help businesses understand what is happening in their data, uncover useful insights, and build clear dashboards that support better decisions.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn btn-ghost" href="mailto:ziad.ahmed20133@gmail.com">Let's work together</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img class="avatar" src="profile.jpg" alt="Portrait of Ziad Ahmed" onerror="this.style.display='none'">
+        <h3>Ziad Ahmed Mohamed</h3>
+        <p>Data Analyst focused on analytics, reporting and business intelligence.</p>
+        <div class="availability"><span class="dot"></span> Open to opportunities & collaboration</div>
+        <div class="mini-stats">
+          <div class="mini-stat"><strong>Power BI</strong><small>Business intelligence</small></div>
+          <div class="mini-stat"><strong>Python</strong><small>Analysis & automation</small></div>
+          <div class="mini-stat"><strong>SQL</strong><small>Data querying</small></div>
+          <div class="mini-stat"><strong>Excel</strong><small>Reporting & analysis</small></div>
+        </div>
+      </aside>
+    </div>
 
-    <section data-aos="zoom-in">
-      <h2>Services</h2>
-      <div class="service"><h3>📊 Data Analysis & Insights</h3><p>Exploratory Data Analysis (EDA), trend detection, and insights using Python, Excel, and SQL.</p></div>
-      <div class="service"><h3>📈 BI Dashboard Development</h3><p>Interactive dashboards with Power BI for KPI monitoring and insights.</p></div>
-      <div class="service"><h3>🧠 Machine Learning & Prediction</h3><p>Basic ML models using Python and Scikit-learn.</p></div>
-      <div class="service"><h3>🛠️ Data Cleaning</h3><p>Handling missing values, formatting, and preprocessing.</p></div>
-      <div class="service"><h3>📤 Automated Reports</h3><p>Using Python scripts, Excel, and Power BI to automate reports.</p></div>
-    </section>
-
-    <section data-aos="fade-up">
-      <h2>Projects</h2>
-      <div class="project">
-        <h3>Sales Analytics Dashboard – Power BI</h3>
-        <p>Interactive dashboard to analyze revenue and sales KPIs.</p>
-        <a href="https://www.linkedin.com/posts/ziadahmedanalyst_powerbi-salesanalytics-datavisualization-activity-7233143509195649024-3h6N">View Project</a>
-      </div>
-      <div class="project">
-        <h3>HR Analytics Dashboard – Power BI</h3>
-        <p>Dashboard for employee attrition and HR KPIs.</p>
-        <a href="https://www.linkedin.com/posts/ziadahmedanalyst_powerbi-hranalytics-datavisualization-activity-7235451972697395200-8ozt">View Project</a>
-      </div>
-      <div class="project">
-        <h3>Financial Data Analysis – Python</h3>
-        <p>Analyzing financial KPIs using Pandas & Matplotlib.</p>
-        <a href="https://www.kaggle.com/code/ziadahmed965/finance-analysis">View on Kaggle</a>
-      </div>
-      <div class="project">
-        <h3>Tips Prediction App – Streamlit</h3>
-        <p>App for predicting restaurant tips using ML.</p>
-        <a href="https://tipsdash.streamlit.app/">Try the App</a>
-      </div>
-    </section>
-
-    <section data-aos="zoom-in">
-      <h2>Experience</h2>
-      <div class="experience">
-        <h3>Technical Support – EFS Misr (Palm Hills)</h3>
-        <p>Specialist in Hikvision camera systems at Hacienda Bay. Install, configure, maintain, and train users on surveillance systems in a luxury environment.</p>
-      </div>
-      <div class="experience">
-        <h3>Business Analyst – Baby Care Factory</h3>
-        <p>Achieved 40% revenue growth in 3 months by launching 4 product features using data insights.</p>
-      </div>
-      <div class="experience">
-        <h3>Intern – NTI Data Analysis Diploma</h3>
-        <p>Completed 120h diploma with a marketing campaign project using Power BI and Python.</p>
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="section-kicker">A little about me</div><h2>Analytical thinking.<br>Practical outcomes.</h2></div><p class="section-desc">The goal is not just to make charts. It is to make information easier to understand and act on.</p></div>
+        <div class="about-grid">
+          <div class="panel reveal"><p>I’m a Data Analyst with a background in engineering and hands-on training in data analytics. I work with Power BI, Python, SQL and Excel to clean data, explore trends, track KPIs and communicate findings. I enjoy translating complex datasets into clear stories that help teams make informed decisions.</p></div>
+          <div class="panel focus-list reveal">
+            <div class="focus-item"><span class="focus-icon">⌁</span><div><strong>Business-first analysis</strong><small>Start with the question, then find the right data.</small></div></div>
+            <div class="focus-item"><span class="focus-icon">▦</span><div><strong>Clear reporting</strong><small>Make performance and KPIs easy to follow.</small></div></div>
+            <div class="focus-item"><span class="focus-icon">↗</span><div><strong>Actionable insights</strong><small>Turn findings into practical next steps.</small></div></div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section data-aos="fade-up">
-      <h2>Certificates</h2>
-      <div class="certificate"><h3>Google Advanced Data Analytics</h3><a href="https://coursera.org/verify/professional-cert/85IOU9JVEHI7">Verify Certificate</a></div>
-      <div class="certificate"><h3>Google Data Analytics</h3><a href="https://coursera.org/verify/professional-cert/HQBHNJTZDCJU">Verify Certificate</a></div>
-      <div class="certificate"><h3>NTI Data Analysis Diploma</h3><a href="https://www.linkedin.com/posts/ziadahmedanalyst_activity-7273008413616361473-M19G">View on LinkedIn</a></div>
-      <div class="certificate"><h3>Udemy – ML Certificate</h3><a href="https://www.udemy.com/certificate/UC-0aa702cd-4a0e-4948-bbea-510438b5c0e7/">Verify Certificate</a></div>
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="section-kicker">What I can help with</div><h2>Services</h2></div><p class="section-desc">From raw spreadsheets to decision-ready reporting.</p></div>
+        <div class="services">
+          <article class="service reveal"><div class="iconbox">▥</div><h3>Data Analysis & Insights</h3><p>Explore business data, identify patterns, monitor trends and answer specific business questions.</p></article>
+          <article class="service reveal"><div class="iconbox">▦</div><h3>Power BI Dashboards</h3><p>Build interactive dashboards to track KPIs, understand performance and support decisions.</p></article>
+          <article class="service reveal"><div class="iconbox">⌘</div><h3>Data Cleaning</h3><p>Prepare datasets by handling missing values, duplicates, inconsistent formats and data quality issues.</p></article>
+          <article class="service reveal"><div class="iconbox">⌗</div><h3>SQL Data Analysis</h3><p>Query, filter and combine relational data to produce useful analysis-ready datasets.</p></article>
+          <article class="service reveal"><div class="iconbox">⚙</div><h3>Python Analytics</h3><p>Use Python for exploratory analysis, visualization, data preparation and simple predictive models.</p></article>
+          <article class="service reveal"><div class="iconbox">↻</div><h3>Reporting Automation</h3><p>Reduce repetitive reporting work with structured workflows using Excel and Python.</p></article>
+        </div>
+      </div>
     </section>
 
-    <section data-aos="fade-up">
-      <h2>Skills</h2>
-      <ul class="skills">
-        <li>Power BI</li><li>Excel</li><li>SQL</li><li>Python</li><li>Pandas</li><li>Matplotlib</li><li>Streamlit</li><li>Tableau</li><li>Data Modeling</li><li>ETL</li>
-      </ul>
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="section-kicker">Selected work</div><h2>Projects</h2></div><p class="section-desc">A selection of analytics and data applications. Open a project to explore the work.</p></div>
+        <div class="projects">
+          <article class="project reveal"><div class="project-visual"><div class="dash-ui"><div class="dash-box"><b>Sales</b><i></i></div><div class="dash-box"><b>KPIs</b><i></i></div><div class="dash-box"><b>Trend</b><div class="bars"><span style="height:35%"></span><span style="height:70%"></span><span style="height:52%"></span><span style="height:90%"></span><span style="height:64%"></span></div></div></div></div><div class="project-type">Power BI · Business intelligence</div><h3>Sales Analytics Dashboard</h3><p>Interactive dashboard designed to explore sales performance, revenue trends and key business metrics.</p><div class="project-links"><a href="https://www.linkedin.com/posts/ziadahmedanalyst_powerbi-salesanalytics-datavisualization-activity-7233143509195649024-3h6N" target="_blank" rel="noopener">View project ↗</a></div></article>
+          <article class="project reveal"><div class="project-visual" style="background:linear-gradient(135deg,#193b48,#17263d)"><div class="dash-ui"><div class="dash-box"><b>People</b><i></i></div><div class="dash-box"><b>Attrition</b><i></i></div><div class="dash-box"><b>HR KPIs</b><div class="bars"><span style="height:55%"></span><span style="height:82%"></span><span style="height:43%"></span><span style="height:68%"></span><span style="height:92%"></span></div></div></div></div><div class="project-type">Power BI · HR analytics</div><h3>HR Analytics Dashboard</h3><p>Dashboard focused on employee attrition and HR metrics to make workforce patterns easier to explore.</p><div class="project-links"><a href="https://www.linkedin.com/posts/ziadahmedanalyst_powerbi-hranalytics-datavisualization-activity-7235451972697395200-8ozt" target="_blank" rel="noopener">View project ↗</a></div></article>
+          <article class="project reveal"><div class="project-visual" style="background:linear-gradient(135deg,#49375d,#17263d)"><div class="dash-ui"><div class="dash-box"><b>Finance</b><i></i></div><div class="dash-box"><b>Python</b><i></i></div><div class="dash-box"><b>Analysis</b><div class="bars"><span style="height:48%"></span><span style="height:65%"></span><span style="height:87%"></span><span style="height:58%"></span><span style="height:95%"></span></div></div></div></div><div class="project-type">Python · Data analysis</div><h3>Financial Data Analysis</h3><p>Exploratory financial analysis using Pandas and Matplotlib to examine data and visualize key patterns.</p><div class="project-links"><a href="https://www.kaggle.com/code/ziadahmed965/finance-analysis" target="_blank" rel="noopener">View on Kaggle ↗</a></div></article>
+          <article class="project reveal"><div class="project-visual" style="background:linear-gradient(135deg,#174d55,#17263d)"><div class="dash-ui"><div class="dash-box"><b>Tips</b><i></i></div><div class="dash-box"><b>Model</b><i></i></div><div class="dash-box"><b>Predict</b><div class="bars"><span style="height:42%"></span><span style="height:76%"></span><span style="height:61%"></span><span style="height:88%"></span><span style="height:70%"></span></div></div></div></div><div class="project-type">Streamlit · Machine learning</div><h3>Tips Prediction App</h3><p>Interactive app that demonstrates a simple machine-learning workflow for restaurant tip prediction.</p><div class="project-links"><a href="https://tipsdash.streamlit.app/" target="_blank" rel="noopener">Try the app ↗</a></div></article>
+        </div>
+      </div>
     </section>
 
-    <section data-aos="zoom-in">
-      <h2>Contact</h2>
-      <ul class="contact">
-        <li>📧 <a href="mailto:ziad.ahmed20133@gmail.com">ziad.ahmed20133@gmail.com</a></li>
-        <li>🔗 <a href="https://www.linkedin.com/in/ziadahmedanalyst">LinkedIn</a></li>
-        <li>💻 <a href="https://github.com/ziadahmed26">GitHub</a></li>
-        <li>🌐 <a href="https://ziadahmed26.github.io/portfolioo/">My Portfolio</a></li>
-      </ul>
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="section-kicker">Tools & technologies</div><h2>Technical skills</h2></div><p class="section-desc">A practical toolkit for working across the analytics workflow.</p></div>
+        <div class="panel reveal"><div class="skills-wrap"><span class="skill">Power BI</span><span class="skill">Microsoft Excel</span><span class="skill">SQL</span><span class="skill">Python</span><span class="skill">Pandas</span><span class="skill">Matplotlib</span><span class="skill">Streamlit</span><span class="skill">Tableau</span><span class="skill">Data Cleaning</span><span class="skill">Data Modeling</span><span class="skill">ETL</span><span class="skill">Exploratory Data Analysis</span><span class="skill">Statistics</span><span class="skill">Machine Learning</span></div></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="section-kicker">Professional background</div><h2>Experience & training</h2></div></div>
+        <div class="panel timeline reveal">
+          <div class="role"><div class="role-date">Professional experience</div><div><h3>Technical Support — EFS Misr (Palm Hills)</h3><p>Supported Hikvision surveillance systems at Hacienda Bay, including installation, configuration, maintenance and troubleshooting.</p></div></div>
+          <div class="role"><div class="role-date">Training</div><div><h3>Data Analysis Track — National Telecommunication Institute (NTI)</h3><p>Completed an intensive data analysis track covering analytics tools and practical data work.</p></div></div>
+          <div class="role"><div class="role-date">Education</div><div><h3>Engineering background</h3><p>Faculty of Sugar and Integrated Industries Technology — graduated 2025.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="section-kicker">Continuous learning</div><h2>Certifications</h2></div></div>
+        <div class="certs">
+          <article class="cert reveal"><div class="iconbox">✓</div><div><h3>Google Advanced Data Analytics</h3><p>Coursera · <a href="https://coursera.org/verify/professional-cert/85IOU9JVEHI7" target="_blank" rel="noopener">Verify certificate ↗</a></p></div></article>
+          <article class="cert reveal"><div class="iconbox">✓</div><div><h3>Google Data Analytics</h3><p>Coursera · <a href="https://coursera.org/verify/professional-cert/HQBHNJTZDCJU" target="_blank" rel="noopener">Verify certificate ↗</a></p></div></article>
+          <article class="cert reveal"><div class="iconbox">✓</div><div><h3>NTI Data Analysis Track</h3><p><a href="https://www.linkedin.com/posts/ziadahmedanalyst_activity-7273008413616361473-M19G" target="_blank" rel="noopener">View on LinkedIn ↗</a></p></div></article>
+          <article class="cert reveal"><div class="iconbox">✓</div><div><h3>Machine Learning Certificate</h3><p>Udemy · <a href="https://www.udemy.com/certificate/UC-0aa702cd-4a0e-4948-bbea-510438b5c0e7/" target="_blank" rel="noopener">Verify certificate ↗</a></p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div><div class="section-kicker">Have a project in mind?</div><h2>Let's make your data useful.</h2><p>For data analytics, dashboard development or professional opportunities, get in touch.</p></div>
+          <div class="contact-links"><a class="btn btn-primary" href="mailto:ziad.ahmed20133@gmail.com">Email me ↗</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/ziadahmedanalyst" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn btn-ghost" href="https://github.com/ziadahmed26" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    &copy; 2025 Ziad Ahmed Mohamed | All rights reserved
-  </footer>
-
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>AOS.init({ duration: 1000 });</script>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Ziad Ahmed Mohamed. All rights reserved.</span><span>Built with a focus on clarity, data and impact.</span></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
 </body>
 </html>
